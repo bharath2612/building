@@ -1,7 +1,7 @@
 export const portfolioData = {
   hero: {
     name: "Hi, I'm Bharath.",
-    title: "Founder at <a href='https://prop8t.com' target='_blank' class='site-link' rel='noopener noreferrer'>Prop8t</a>, where we craft AI agents that push what's possible. I'm an optimist at heart, always chasing ideas that seem just out of reach. Welcome to my little space on the internet.",
+    title: "Founder at <a href='https://prop8t.ai' target='_blank' class='site-link' rel='noopener noreferrer'>Prop8t</a>, where we craft AI agents that push what's possible. I'm an optimist at heart, always chasing ideas that seem just out of reach. Welcome to my little space on the internet.",
     socialLinks: [
       { type: "github", url: "https://github.com/bharath2612" },
       { type: "linkedin", url: "https://www.linkedin.com/in/bharath-chippa-455652156/" },
